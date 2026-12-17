@@ -31,6 +31,23 @@ namespace ReflectionLab
                 Console.WriteLine();
                 //Console.WriteLine($"{property.SetMethod} - {property.SetMethod?.DeclaringType}");
             }
+
+            Console.WriteLine("===============");
+            var constructors = type.GetConstructors();
+            foreach (var constructor in constructors) {
+                Console.WriteLine($"{constructor}");
+                var parameters = constructor.GetParameters();
+                Console.WriteLine("Parameters: " + string.Join(", ", parameters));
+            }
+
+            Console.WriteLine("===============");
+            //object? instance = Activator.CreateInstance(type, new object[] { "Dune" });
+            object? instance = Activator.CreateInstance(type, "Dune");
+            Console.WriteLine(instance);
+
+            var constructorObject = type.GetConstructor(new[] { typeof(object) }) ?? throw new InvalidOperationException("Book(object) constructor not found.");
+            var instanceObjectConstructor = constructorObject.Invoke(new object[] { "Dune" });
+            Console.WriteLine(instanceObjectConstructor); // Title: [objectTitle]: Dune
         }
 
         private static string FormatAccessor(MethodInfo mi)

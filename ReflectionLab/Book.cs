@@ -7,7 +7,12 @@
 
         public Book(string title)
         {
-            Title = title;
+            Title = "[stringTitle]: " + title;
+        }
+
+        public Book(object titleObject)
+        {
+            Title = "[objectTitle]: " + (string)titleObject;
         }
 
         public void Rename(string newTitle)
