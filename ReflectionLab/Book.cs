@@ -3,6 +3,7 @@
     public class Book
     {
         public string Title { get; private set; }
+        public int TitleLength => Title.Length;
 
         public Book(string title)
         {
