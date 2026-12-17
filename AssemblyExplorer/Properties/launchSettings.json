@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "AssemblyExplorer": {
+      "commandName": "Project",
+      "commandLineArgs": "\"D:\\DEVELOPMENT\\CSharpBasePortfolio\\ReflectionLab\\DemoLibrary\\bin\\Debug\\net10.0\\DemoLibrary.dll\""
+    }
+  }
+}

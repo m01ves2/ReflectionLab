@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="AssemblyExplorer/AssemblyExplorer.csproj" Id="15a13617-536f-4d27-bb86-709aee32b7f6" />
+  <Project Path="DemoLibrary/DemoLibrary.csproj" Id="7556f7a9-331c-49de-912c-412971e885be" />
+</Solution>
