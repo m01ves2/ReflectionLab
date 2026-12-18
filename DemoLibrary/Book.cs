@@ -4,6 +4,7 @@ using System.Text;
 
 namespace DemoLibrary
 {
+    [Obsolete("Demo attribute on Book")]
     public class Book
     {
         public string Title { get; private set; }
@@ -29,6 +30,7 @@ namespace DemoLibrary
             return "Title: " + Title;
         }
 
+        [Obsolete("Use the new overload.")]
         public string ToString(string prefix)
         {
             return $"Title: {prefix} " + Title;
