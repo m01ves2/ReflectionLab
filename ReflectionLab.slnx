@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CsvImporterPlugin/CsvImporterPlugin.csproj" Id="f199f2c1-a471-46a2-8458-f6fb3ab5f437" />
+  <Project Path="PluginContracts/PluginContracts.csproj" Id="2e8227f5-9f03-41b3-b1d9-775ab924b9f8" />
+  <Project Path="PluginHost/PluginHost.csproj" Id="377e57bd-5e12-4196-a4ee-72ad5dfd1615" />
+</Solution>
